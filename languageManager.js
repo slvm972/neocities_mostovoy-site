@@ -54,6 +54,8 @@ if (typeof window.LanguageManager === 'undefined') {
     const newsTitle = document.getElementById('newsTitle');
 
     if (mainTitle) mainTitle.textContent = this.get('mainTitle');
+    document.title = this.get('mainTitle');
+    document.documentElement.lang = lang;
     if (subtitle) subtitle.textContent = this.get('subtitle');
     if (poetryTitle) poetryTitle.textContent = this.get('poetryTitle');
     if (musicTitle) musicTitle.textContent = this.get('musicTitle');

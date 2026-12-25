@@ -37,6 +37,7 @@ const translations = {
     externalLinkPoetry: '🔗 Полная коллекция на Stihi.ru',
     externalLinkMusic: '🔗 Полная коллекция на SoundCloud',
     externalLinkVideo: '🔗 Все видео на YouTube',
+    openOnYoutube: '🔗 Открыть на YouTube',
     // ✅ НОВОЕ: Тексты для Ko-fi - мягкий подход
     supportTitle: 'Поддержать творчество',
     supportText: 'Если вам нравится моё творчество, вы можете поддержать его. Спасибо за внимание и время!'
@@ -75,6 +76,7 @@ const translations = {
     externalLinkPoetry: '🔗 Повна колекція на Stihi.ru',
     externalLinkMusic: '🔗 Повна колекція на SoundCloud',
     externalLinkVideo: '🔗 Всі відео на YouTube',
+    openOnYoutube: '🔗 Відкрити на YouTube',
     // ✅ НОВОЕ: Тексти для Ko-fi - м'який підхід
     supportTitle: 'Підтримати творчість',
     supportText: 'Якщо вам подобається моя творчість, ви можете її підтримати. Дякую за увагу та час!'
@@ -113,6 +115,7 @@ const translations = {
     externalLinkPoetry: '🔗 Full collection on Stihi.ru',
     externalLinkMusic: '🔗 Full collection on SoundCloud',
     externalLinkVideo: '🔗 All videos on YouTube',
+    openOnYoutube: '🔗 Open on YouTube',
     // ✅ НОВОЕ: Тексти для Ko-fi - м'який підхід
     supportTitle: 'Support my work',
     supportText: 'If you enjoy my creative work, you can support it here. Thank you for your attention and time!'
@@ -151,6 +154,7 @@ const translations = {
     externalLinkPoetry: '🔗 האוסף המלא ב-Stihi.ru',
     externalLinkMusic: '🔗 האוסף המלא ב-SoundCloud',
     externalLinkVideo: '🔗 כל הסרטונים ב-YouTube',
+    openOnYoutube: '🔗 פתח ב-YouTube',
     // ✅ НОВОЕ: Тексти для Ko-fi - м'який підхід
     supportTitle: 'תמיכה ביצירה',
     supportText: 'אם אתם נהנים מהיצירה שלי, אתם יכולים לתמוך בה כאן. תודה על תשומת הלב והזמן!'

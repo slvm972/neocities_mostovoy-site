@@ -329,7 +329,7 @@ if (typeof window.MediaManager === 'undefined') {
               ${this.escapeHtml(v.title)}
             </h4>
             <a href="${this.escapeHtml(v.link)}" target="_blank" style="color: #007bff; text-decoration: none; font-size: 14px;">
-              🔗 Відкрити на YouTube
+              ${typeof LanguageManager !== 'undefined' ? LanguageManager.get('openOnYoutube') : '🔗 Відкрити на YouTube'}
             </a>
           </div>
         `;
